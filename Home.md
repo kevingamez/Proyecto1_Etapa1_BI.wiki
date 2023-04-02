@@ -26,4 +26,4 @@ El preprocesamiento de los datos se enfocó en transformar las reseñas de pelí
 # Visualización de resultados
 
 # Conclusiones
-# Referencias
+# Trabajo en equipo
