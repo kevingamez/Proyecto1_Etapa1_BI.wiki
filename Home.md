@@ -12,11 +12,14 @@ El objetivo principal de este proyecto es fortalecer las competencias necesarias
 | Organización y rol dentro de ella que se beneficia con la oportunidad definida  | La implementación de herramientas de análisis de sentimientos para procesar la retroalimentación de los clientes puede ser beneficiosa para empresas de cualquier industria, permitiendo entender tanto lo que se está haciendo bien como lo que se puede mejorar. Entre más grande sea la empresa o más datos se deseen analizar, mayores serían las ventajas de escalamiento que tendría el procesamiento automático. En el caso de reseñas de películas, las personas y entidades que trabajan en la industria del cine podrían beneficiarse al obtener información valiosa para tomar decisiones fundamentadas en cuanto a la producción, distribución y exhibición de películas. Además, los clientes también se beneficiarían al recibir un contenido más acorde a sus gustos.  |
 |  Técnicas y algoritmos a utilizar |  Usaremos los algoritmos de Logistic Regression, Random Forest y Multinomial Naive Bayes. Esto se debe a que estos algoritmos nos permiten predecir la categoría a la que un elemento pertenecerá basándonos en una serie de entradas, las cuales en este caso son los textos de las reseñas  |
 
+
+
+# Entendimiento y preparación de los datos
+
 ## Descripción de los datos
 Se evaluaron diferentes características de una tabla de datos con reseñas de películas, incluyendo su tamaño, disposición y valores. Se identificó una columna que no aportaba información y se ajustó la carga de datos para ignorarla. Se utilizó la librería pandas_profiling para obtener estadísticas de los textos y se encontró que la longitud de los comentarios sigue una distribución normal, lo que indica que cada reseña tiene suficiente información para que el modelo a implementar pueda inferir si la reseña es positiva o negativa. También se identificó una alta frecuencia de palabras que no aportan información y la presencia de caracteres no alfanuméricos en las reseñas, lo que es importante para la limpieza de datos. Se concluyó que la calidad de los datos en términos generales es buena, pero se detectaron dos entradas duplicadas y algunas reseñas escritas en inglés que deberán ser tratadas en la siguiente sección.
 
-# Preparación de los datos
-
+## Preprocesamiento
 El preprocesamiento de los datos se enfocó en transformar las reseñas de películas en datos estructurados para entrenar un modelo de aprendizaje automático. Se eliminaron entradas repetidas y en inglés, y se aplicó tokenización, normalización y lematización con la librería Stanza para agrupar las palabras con un significado similar. Se eliminaron palabras que no aportan información, se eliminaron signos de puntuación y símbolos no alfanuméricos, pero se mantuvieron las tildes en las palabras, ya que son importantes para determinar su significado en español. Se usó la librería num2words para reemplazar los números por su representación en texto y se utilizó vector-embedding con la librería sci-kit learn para codificar cada palabra como un vector en un espacio vectorial, considerando la frecuencia relativa con la que aparecen las palabras en las reseñas, y se construyó una matriz numérica para representar los textos.
 # Análisis de sentimientos
 
