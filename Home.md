@@ -6,7 +6,12 @@ El objetivo principal de este proyecto es fortalecer las competencias necesarias
 ## Descripción de los datos
 Se evaluaron diferentes características de una tabla de datos con reseñas de películas, incluyendo su tamaño, disposición y valores. Se identificó una columna que no aportaba información y se ajustó la carga de datos para ignorarla. Se utilizó la librería pandas_profiling para obtener estadísticas de los textos y se encontró que la longitud de los comentarios sigue una distribución normal, lo que indica que cada reseña tiene suficiente información para que el modelo a implementar pueda inferir si la reseña es positiva o negativa. También se identificó una alta frecuencia de palabras que no aportan información y la presencia de caracteres no alfanuméricos en las reseñas, lo que es importante para la limpieza de datos. Se concluyó que la calidad de los datos en términos generales es buena, pero se detectaron dos entradas duplicadas y algunas reseñas escritas en inglés que deberán ser tratadas en la siguiente sección.
 
-#  Entendimiento del negocio y enfoque analítico
+##  Entendimiento del negocio 
+
+La comunicación y retroalimentación del cliente son importantes para cualquier empresa y la analítica de textos es una herramienta útil para procesar grandes cantidades de comentarios. En este caso, se utilizará el análisis de sentimientos para determinar si las reseñas de ciertas películas son positivas o negativas. La implementación de estas herramientas permite a la empresa tomar decisiones más fundamentadas y acertadas, como identificar y gestionar quejas rápidamente, mantener las películas más importantes y decidir qué productos o líneas de negocio pueden dejar de ofrecer sin afectar a los clientes.
+## Enfoque analítico
+
+Con este proyecto se pretende realizar predicciones categóricas (positivo/negativo) mediante el procesamiento del lenguaje natural (reseñas). Lo anterior mediante el modelamiento de algoritmos de machine learning de tipo supervisado. Específicamente, usaremos los algoritmos de Logistic Regression, Random Forest y Multinomial Naive Bayes. Esto se debe a que estos algoritmos nos permiten predecir la categoría a la que un elemento pertenecerá basándonos en una serie de entradas, las cuales en este caso son los textos de las reseñas
 
 # Preparación de los datos
 
