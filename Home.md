@@ -37,6 +37,10 @@ Random Forest es un algoritmo de aprendizaje supervisado utilizado para clasific
 # Resultados
 
 # Conclusiones
+
+Los tres algoritmos de Regresión Logística, Naive Bayes y Random Forest tienen resultados similares en términos de precisión, recall y F1-score. Sin embargo, la Regresión Logística tiene la mayor precisión global y la mayor precisión en la clasificación de sentimientos negativos, mientras que Naive Bayes tiene la mayor precisión en la clasificación de sentimientos positivos y Random Forest tiene el mayor recall en ambas clasificaciones. Todos los algoritmos tienen valores de F1-score similares, indicando que son igualmente eficaces en la combinación de precisión y recall. En general, la Regresión Logística tiene el mejor rendimiento en la clasificación global.
+
+El objetivo del negocio es procesar grandes cantidades de texto para la extracción de conocimiento que apoye la toma de decisiones. De los tres algoritmos evaluados, la regresión logística tiene un mejor rendimiento en términos de precisión, recall y F1-score para ambas categorías, positiva y negativa, en comparación con Native Bayes y Random Forest. Además, la regresión logística es un modelo lineal que se puede interpretar fácilmente, lo que puede ser útil para la organización a la hora de extraer conocimiento. Por lo tanto, se recomienda usar la regresión logística como algoritmo de clasificación para el análisis de sentimientos de comentarios de películas.
 # Trabajo en equipo
 | Integrante  | Rol  |  Horas |  Tareas realizadas | Desafíos  |  Puntaje |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
