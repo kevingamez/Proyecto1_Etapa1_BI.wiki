@@ -23,6 +23,7 @@ Se evaluaron diferentes características de una tabla de datos con reseñas de p
 El preprocesamiento de los datos se enfocó en transformar las reseñas de películas en datos estructurados para entrenar un modelo de aprendizaje automático. Se eliminaron entradas repetidas y en inglés, y se aplicó tokenización, normalización y lematización con la librería Stanza para agrupar las palabras con un significado similar. Se eliminaron palabras que no aportan información, se eliminaron signos de puntuación y símbolos no alfanuméricos, pero se mantuvieron las tildes en las palabras, ya que son importantes para determinar su significado en español. Se usó la librería num2words para reemplazar los números por su representación en texto y se utilizó vector-embedding con la librería sci-kit learn para codificar cada palabra como un vector en un espacio vectorial, considerando la frecuencia relativa con la que aparecen las palabras en las reseñas, y se construyó una matriz numérica para representar los textos.
 # Modelado y evaluación
 En esta fase se implementaron tres algoritmos diferentes para generar el modelo de clasificación. Estos tres algoritmos fueron medidos bajo las mismas métricas y se tomó el modelo con mejores resultados para presentar al cliente; las métricas utilizadas son las siguientes: accuracy, precision, recall y score f1. 
+
 ### Multinomial Naive Bayes (Sara Plazas)
 El Multinomial Naive Bayes es un método de aprendizaje supervisado que se utiliza para clasificar textos basados en la probabilidad de ocurrencia de palabras. Se implementa en Python con la librería SciKit-Learn y se divide el conjunto de datos en entrenamiento y validación. Se busca el mejor modelo a través de la búsqueda de hiper-parámetros con GridSearchCV y se obtiene el mejor modelo con un Alpha de 1 y un valor de falso para el parámetro fit_prior. Se corre el modelo final con estos parámetros y se utilizan las métricas de desempeño con el conjunto de validación para estimar la capacidad real del modelo.
 
@@ -35,6 +36,14 @@ La regresión logística es un algoritmo de aprendizaje supervisado que clasific
 Random Forest es un algoritmo de aprendizaje supervisado utilizado para clasificar datos. Este método construye múltiples árboles de decisión independientes, cada uno entrenado con un subconjunto aleatorio de datos. Durante la fase de entrenamiento, cada árbol genera una predicción de salida para cada conjunto de características de entrada. Finalmente, se promedian los árboles construidos para obtener un modelo más robusto que reduce el sesgo y el sobreajuste. La implementación de este método se realizó utilizando la clase RandomForestClassifier de la biblioteca SciKit-Learn en Python y se utilizó validación cruzada y búsqueda de hiperparámetros para ajustar la complejidad y precisión del modelo.
 
 # Resultados
+
+### Multinomial Naive Bayes (Sara Plazas)
+
+
+### Logistic Regression (Kevin Gamez)
+
+
+### Random Forest (Andrés Bravo)
 
 # Conclusiones
 
