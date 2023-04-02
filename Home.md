@@ -4,7 +4,7 @@ La Analítica de Textos es un campo interdisciplinario que busca extraer conocim
 
 ## Objetivos del proyecto
 El objetivo principal de este proyecto es fortalecer las competencias necesarias para aplicar efectivamente la metodología de Analítica de Textos en la construcción de soluciones analíticas alineadas con los objetivos del negocio. Además, se busca interactuar con un grupo interdisciplinario para validar y mejorar la calidad de la solución analítica planteada. Específicamente, se busca aplicar las técnicas de Analítica de Textos para la categorización de comentarios de películas en español en las categorías de positivo y negativo.
-
+# Entendimiento del negocio y enfoque analítico
 |  |  |
 | ------------ | ------------ |
 |  Oportunidad/problema Negocio  |  La comunicación y retroalimentación del cliente son importantes para cualquier empresa y la analítica de textos es una herramienta útil para procesar grandes cantidades de comentarios. En este caso, se utilizará el análisis de sentimientos para determinar si las reseñas de ciertas películas son positivas o negativas. La implementación de estas herramientas permite a la empresa tomar decisiones más fundamentadas y acertadas, como identificar y gestionar quejas rápidamente, mantener las películas más importantes y decidir qué productos o líneas de negocio pueden dejar de ofrecer sin afectar a los clientes. |
