@@ -27,3 +27,9 @@ El preprocesamiento de los datos se enfocó en transformar las reseñas de pelí
 
 # Conclusiones
 # Trabajo en equipo
+| Integrante  | Rol  |  Horas |  Tareas realizadas | Desafíos  |  Puntaje |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+|  Andrés Bravo | Líder de proyecto  | 17  | <ul><li>Entendimiento del negocio</li><li>Entendimiento de los datos</li><li>Preparación de los datos</li><li>Algoritmo Random Forest</li><li>Informe</li></ul>  | Realizar la preparación de los datos con herramientas que soporten el español  |  33.33|
+| Kevin Gámez  |  Líder de analítica |  17 | <ul><li>Entendimiento de los datos</li><li>Algoritmo Logistic Regression</li><li>Análisis del mejor modelo</li><li>Informe</li></ul>  |   | 33.33  |
+|  Sara Plazas |  Líder del negocio |  17 |  <ul><li>Entendimiento del negocio</li><li>Entendimiento de los datos</li><li>Preparación de los datos</li><li>Algoritmo Naive Bayes</li><li>Informe</li></ul>  |   |  33.33 |
+
