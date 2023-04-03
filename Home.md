@@ -1,7 +1,7 @@
 # Video
 [Video explicativo](https://www.youtube.com/watch?v=n5xgZ0ewE4A)
 # Documento
-[Documento](https://github.com/kevingamez/Proyecto1_Etapa1_BI/blob/main/Notebook%20Desarrollado/Proyecto1.ipynb)
+[Documento]([BI-Proyecto.pdf](https://github.com/kevingamez/Proyecto1_Etapa1_BI/blob/main/BI-Proyecto.pdf))
 # Notebook
 [Notebook del Proyecto](https://github.com/kevingamez/Proyecto1_Etapa1_BI/blob/main/Notebook%20Desarrollado/Proyecto1.ipynb)
 # Datos Limpios
